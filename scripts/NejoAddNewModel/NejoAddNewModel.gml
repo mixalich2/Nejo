@@ -1,9 +1,9 @@
-/// Это самая простая фунцкия для добавления модели. Рекомендуется
+/// Это самая примитивная фунцкия для добавления модели. Рекомендуется
 /// делать самостоятельно через new ___nejo_core(), т.к. это дает
 /// большую гибкость, а эта фунцкия с токльо БАЗОВЫМ функционалом
 /// @func NejoAddNewModel(soundtracks, transitions_time, priority, model_name)
 /// @param {Array<Asset.GMSound>} soundtracks
-/// @param {Real} transitions_time In milliseconds
+/// @param {Real} transitions_time В миллисекундах
 /// @param {Real} priority
 /// @param {String} model_name
 function NejoAddNewModel(_array, _transition_time, _priority, _model_name)

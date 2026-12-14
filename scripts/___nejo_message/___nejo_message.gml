@@ -1,4 +1,4 @@
-/// @func ___nejo_message()
+/// @func ___nejo_message(string)
 /// @param {String} string
 function ___nejo_message(_string)
 {
