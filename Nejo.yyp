@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"example","folderPath":"folders/example.yy","name":"example","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"soundTracks","folderPath":"folders/example/soundTracks.yy","name":"soundTracks","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"nejo","folderPath":"folders/nejo.yy","name":"nejo","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"private","folderPath":"folders/nejo/private.yy","name":"private","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"public","folderPath":"folders/nejo/public.yy","name":"public","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -24,7 +25,8 @@
   },
   "name":"Nejo",
   "resources":[
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"___nejo_example_object","path":"objects/___nejo_example_object/___nejo_example_object.yy",},},
+    {"id":{"name":"___nejo_example_room","path":"rooms/___nejo_example_room/___nejo_example_room.yy",},},
     {"id":{"name":"___nejo_core","path":"scripts/___nejo_core/___nejo_core.yy",},},
     {"id":{"name":"___nejo_info","path":"scripts/___nejo_info/___nejo_info.yy",},},
     {"id":{"name":"___nejo_message","path":"scripts/___nejo_message/___nejo_message.yy",},},
@@ -32,11 +34,13 @@
     {"id":{"name":"NejoAddNewModel","path":"scripts/NejoAddNewModel/NejoAddNewModel.yy",},},
     {"id":{"name":"NejoModelInterract","path":"scripts/NejoModelInterract/NejoModelInterract.yy",},},
     {"id":{"name":"NejoStartModel","path":"scripts/NejoStartModel/NejoStartModel.yy",},},
+    {"id":{"name":"mus_battle","path":"sounds/mus_battle/mus_battle.yy",},},
+    {"id":{"name":"mus_relaxed","path":"sounds/mus_relaxed/mus_relaxed.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"___nejo_example_room","path":"rooms/___nejo_example_room/___nejo_example_room.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

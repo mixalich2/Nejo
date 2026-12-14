@@ -7,7 +7,7 @@ function ___nejo_core() constructor
 	state = 0;
 	transition_time = 0; // in milliseconds.
 	
-	model = []; // - создается при NejoStartModel
+	model = []; // - создается при NejoStartModel(...)
 	
 	// - не особо важные функции
 	emmiter = undefined;

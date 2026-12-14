@@ -15,6 +15,7 @@ function NejoAddNewModel(_array, _transition_time, _priority, _model_name)
 	_core.priority = _priority;
 	
 	___nejo_add_model(_core, string(_model_name));
-	
 	___nejo_message("Добавлена новая модель Nejo через NejoAddNewModel(...)");
+	
+	return _core;
 }
