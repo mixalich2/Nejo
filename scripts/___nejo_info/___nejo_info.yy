@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"___nejo_info",
   "parent":{
-    "name":"Nejo",
-    "path":"folders/Nejo.yy",
+    "name":"private",
+    "path":"folders/nejo/private.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

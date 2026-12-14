@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NejoModelInterract",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NejoModelInterract",
+  "parent":{
+    "name":"public",
+    "path":"folders/nejo/public.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

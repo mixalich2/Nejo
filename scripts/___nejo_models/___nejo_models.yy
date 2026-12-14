@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"___nejo_models",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"___nejo_models",
+  "parent":{
+    "name":"private",
+    "path":"folders/nejo/private.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NejoAddNewModel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NejoAddNewModel",
+  "parent":{
+    "name":"public",
+    "path":"folders/nejo/public.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
